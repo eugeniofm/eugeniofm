@@ -63,6 +63,11 @@ social:
     icon_pack: fab
     link: https://www.linkedin.com/in/eugeniofm
 
+    # github
+  - icon: github
+    icon_pack: fab
+    link: https://github.com/eugeniofm
+
   - icon: orcid
     icon_pack: ai
     link: https://orcid.org/0000-0002-9539-3462
