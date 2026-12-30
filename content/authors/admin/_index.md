@@ -77,7 +77,7 @@ social:
   # and uncomment the lines below.
   - icon: cv
     icon_pack: ai
-    link: uploads/Eugenio_FriasMiranda_Resume_SU26.pdf
+    link: uploads/Eugenio_FriasMiranda_Long_CV.pdf
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: 'efrias at purdue dot edu'
