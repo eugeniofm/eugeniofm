@@ -21,3 +21,56 @@
   package = "netlify-plugin-hugo-cache-resources"
   [plugins.inputs]
     debug = true
+
+# Redirects. These live here, not in static/_redirects: the theme generates its own
+# _redirects file at build time, which replaces anything in static/_redirects.
+
+[[redirects]]
+  from = "/project/adaptation-and-training-effects-from-a-passive-wearable-resistance-device-during-exercise/"
+  to = "/research/"
+  status = 301
+
+[[redirects]]
+  from = "/project/localization/"
+  to = "/research/"
+  status = 301
+
+[[redirects]]
+  from = "/project/foldpam/"
+  to = "/research/"
+  status = 301
+
+[[redirects]]
+  from = "/uploads/Eugenio_FriasMiranda_Resume_2page_FA24.pdf"
+  to = "/uploads/Eugenio_FriasMiranda_CV.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/uploads/Eugenio_FriasMiranda_Resume_2page_FA25.pdf"
+  to = "/uploads/Eugenio_FriasMiranda_CV.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/uploads/Eugenio_FriasMiranda_Resume_2page_SU26.pdf"
+  to = "/uploads/Eugenio_FriasMiranda_CV.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/uploads/Eugenio_FriasMiranda_Resume_SU26.pdf"
+  to = "/uploads/Eugenio_FriasMiranda_CV.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/cv"
+  to = "/uploads/Eugenio_FriasMiranda_CV.pdf"
+  status = 302
+
+[[redirects]]
+  from = "/cv/"
+  to = "/uploads/Eugenio_FriasMiranda_CV.pdf"
+  status = 302
+
+[[redirects]]
+  from = "/uploads/Eugenio_FriasMiranda_Long_CV.pdf"
+  to = "/uploads/Eugenio_FriasMiranda_CV.pdf"
+  status = 301
